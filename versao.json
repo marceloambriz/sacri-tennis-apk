@@ -1,1 +1,1 @@
-{ "build": 16, "version": "0.18.0", "bytes": 5589121 }
+{ "build": 41, "version": "1.0.0", "bytes": 7665457, "native": "b7a864ca71af0f75", "web": { "url": "https://github.com/marceloambriz/sacri-tennis-apk/releases/download/v41/sacri-tennis-web.zip", "checksum": "682c4b683624a8ca114e6750c9e4bed11d6f101f0a1df1d95eaa880495ec159b", "bytes": 6236554 } }
